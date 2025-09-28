@@ -1,0 +1,237 @@
+1759012363: mosquitto version 2.0.22 starting
+1759012363: Config loaded from /mosquitto/config/mosquitto.conf.
+1759012363: Opening ipv4 listen socket on port 1883.
+1759012363: Opening ipv6 listen socket on port 1883.
+1759012363: mosquitto version 2.0.22 running
+1759012364: New connection from 172.19.0.1:34082 on port 1883.
+1759012364: New client connected from 172.19.0.1:34082 as ESP8266Client (p2, c1, k15).
+1759012405: New connection from ::1:45290 on port 1883.
+1759012405: New client connected from ::1:45290 as auto-B0244BE5-2373-4149-7060-169C8FBB077B (p2, c1, k60).
+1759012456: Client ESP8266Client has exceeded timeout, disconnecting.
+1759012465: New connection from 172.19.0.1:37526 on port 1883.
+1759012465: New client connected from 172.19.0.1:37526 as ESP8266Client (p2, c1, k15).
+1759012485: New connection from 172.19.0.1:52216 on port 1883.
+1759012485: Client ESP8266Client already connected, closing old connection.
+1759012485: New client connected from 172.19.0.1:52216 as ESP8266Client (p2, c1, k15).
+1759012559: New connection from 172.19.0.1:34904 on port 1883.
+1759012559: Client ESP8266Client already connected, closing old connection.
+1759012559: New client connected from 172.19.0.1:34904 as ESP8266Client (p2, c1, k15).
+1759012582: Client ESP8266Client has exceeded timeout, disconnecting.
+1759012595: New connection from 172.19.0.1:53524 on port 1883.
+1759012595: New client connected from 172.19.0.1:53524 as ESP8266Client (p2, c1, k15).
+1759012614: New connection from ::1:52812 on port 1883.
+1759012614: New client connected from ::1:52812 as auto-9654E9AE-CD7E-B24A-EAC8-B04CEECA8AC4 (p2, c1, k60).
+1759012614: Client auto-9654E9AE-CD7E-B24A-EAC8-B04CEECA8AC4 disconnected.
+1759012628: New connection from ::1:37028 on port 1883.
+1759012628: New client connected from ::1:37028 as auto-1C7AC3E6-4FD0-6F0A-649E-8D904EE8631C (p2, c1, k60).
+1759012628: Client auto-1C7AC3E6-4FD0-6F0A-649E-8D904EE8631C disconnected.
+1759012662: New connection from 172.19.0.1:53464 on port 1883.
+1759012662: Client ESP8266Client already connected, closing old connection.
+1759012662: New client connected from 172.19.0.1:53464 as ESP8266Client (p2, c1, k15).
+1759012664: Client auto-B0244BE5-2373-4149-7060-169C8FBB077B disconnected.
+1759014163: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1759015056: Client ESP8266Client has exceeded timeout, disconnecting.
+1759015064: New connection from 172.19.0.1:60496 on port 1883.
+1759015064: New client connected from 172.19.0.1:60496 as ESP8266Client (p2, c1, k15).
+1759015112: New connection from 172.19.0.1:39802 on port 1883.
+1759015112: Client ESP8266Client already connected, closing old connection.
+1759015112: New client connected from 172.19.0.1:39802 as ESP8266Client (p2, c1, k15).
+1759015173: New connection from ::1:51118 on port 1883.
+1759015173: New client connected from ::1:51118 as auto-995B6B20-459D-C646-3A83-EC62D0B69E46 (p2, c1, k60).
+1759015173: Client auto-995B6B20-459D-C646-3A83-EC62D0B69E46 disconnected.
+1759015173: Client ESP8266Client closed its connection.
+1759015964: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1759019770: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1759020666: New connection from 172.19.0.1:38380 on port 1883.
+1759020666: New client connected from 172.19.0.1:38380 as ESP8266Client (p2, c1, k15).
+1759020672: New connection from ::1:60754 on port 1883.
+1759020672: New client connected from ::1:60754 as auto-46508AEB-FF96-3B76-D33B-4428F7841619 (p2, c1, k60).
+1759020672: Client auto-46508AEB-FF96-3B76-D33B-4428F7841619 disconnected.
+1759020672: Client ESP8266Client closed its connection.
+1759021045: New connection from 172.19.0.1:37176 on port 1883.
+1759021045: New client connected from 172.19.0.1:37176 as ESP8266Client (p2, c1, k15).
+1759021051: New connection from 172.19.0.1:37188 on port 1883.
+1759021051: Client ESP8266Client already connected, closing old connection.
+1759021051: New client connected from 172.19.0.1:37188 as ESP8266Client (p2, c1, k15).
+1759021055: New connection from ::1:39214 on port 1883.
+1759021055: New client connected from ::1:39214 as auto-718DF924-E4F4-C865-D383-8AEFD1F1B6C7 (p2, c1, k60).
+1759021055: Client auto-718DF924-E4F4-C865-D383-8AEFD1F1B6C7 disconnected.
+1759021055: Client ESP8266Client closed its connection.
+1759021571: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1759023372: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1759026943: New connection from 172.19.0.1:55406 on port 1883.
+1759026943: New client connected from 172.19.0.1:55406 as ESP8266Client (p2, c1, k15).
+1759026962: New connection from 172.19.0.1:56034 on port 1883.
+1759026962: Client ESP8266Client already connected, closing old connection.
+1759026962: New client connected from 172.19.0.1:56034 as ESP8266Client (p2, c1, k15).
+1759027000: Client ESP8266Client has exceeded timeout, disconnecting.
+1759027017: New connection from 172.19.0.1:42168 on port 1883.
+1759027017: New client connected from 172.19.0.1:42168 as ESP8266Client (p2, c1, k15).
+1759027030: New connection from 172.19.0.1:38352 on port 1883.
+1759027030: Client ESP8266Client already connected, closing old connection.
+1759027030: New client connected from 172.19.0.1:38352 as ESP8266Client (p2, c1, k15).
+1759027143: Client ESP8266Client has exceeded timeout, disconnecting.
+1759027374: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1759029174: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1759031405: New connection from 172.19.0.1:60322 on port 1883.
+1759031405: New client connected from 172.19.0.1:60322 as ESP8266Client (p2, c1, k15).
+1759031417: New connection from 172.19.0.1:36374 on port 1883.
+1759031417: Client ESP8266Client already connected, closing old connection.
+1759031417: New client connected from 172.19.0.1:36374 as ESP8266Client (p2, c1, k15).
+1759031725: Client ESP8266Client has exceeded timeout, disconnecting.
+1759031741: New connection from 172.19.0.1:55366 on port 1883.
+1759031741: New client connected from 172.19.0.1:55366 as ESP8266Client (p2, c1, k15).
+1759031753: New connection from ::1:44734 on port 1883.
+1759031753: New client connected from ::1:44734 as auto-E07264EC-F3CD-A18D-C7D2-0C90900AE27E (p2, c1, k60).
+1759031753: Client auto-E07264EC-F3CD-A18D-C7D2-0C90900AE27E disconnected.
+1759031776: Client ESP8266Client has exceeded timeout, disconnecting.
+1759031799: New connection from 172.19.0.1:57916 on port 1883.
+1759031799: New client connected from 172.19.0.1:57916 as ESP8266Client (p2, c1, k15).
+1759031819: New connection from ::1:50486 on port 1883.
+1759031819: New client connected from ::1:50486 as auto-49B48363-8017-68E9-A881-5FD59D4444C1 (p2, c1, k60).
+1759031819: Client auto-49B48363-8017-68E9-A881-5FD59D4444C1 disconnected.
+1759031835: New connection from ::1:41060 on port 1883.
+1759031835: New client connected from ::1:41060 as auto-3BC45F78-623D-CAEA-ED51-C6F78805BC6D (p2, c1, k60).
+1759031835: Client auto-3BC45F78-623D-CAEA-ED51-C6F78805BC6D disconnected.
+1759031843: Client ESP8266Client has exceeded timeout, disconnecting.
+1759031873: New connection from 172.19.0.1:34478 on port 1883.
+1759031873: New client connected from 172.19.0.1:34478 as ESP8266Client (p2, c1, k15).
+1759031877: New connection from ::1:43618 on port 1883.
+1759031877: New client connected from ::1:43618 as auto-65729646-3C20-6C55-DC61-569F2E9F62BF (p2, c1, k60).
+1759031877: Client auto-65729646-3C20-6C55-DC61-569F2E9F62BF disconnected.
+1759031877: Client ESP8266Client closed its connection.
+1759032154: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1759032336: New connection from 172.19.0.1:53972 on port 1883.
+1759032336: New client connected from 172.19.0.1:53972 as ESP8266Client (p2, c1, k15).
+1759032348: New connection from 172.19.0.1:47792 on port 1883.
+1759032348: Client ESP8266Client already connected, closing old connection.
+1759032348: New client connected from 172.19.0.1:47792 as ESP8266Client (p2, c1, k15).
+1759032352: New connection from ::1:51812 on port 1883.
+1759032352: New client connected from ::1:51812 as auto-62BA791A-7737-3C17-9375-7CEB750A4BE1 (p2, c1, k60).
+1759032352: Client auto-62BA791A-7737-3C17-9375-7CEB750A4BE1 disconnected.
+1759032376: Client ESP8266Client has exceeded timeout, disconnecting.
+1759032433: New connection from 172.19.0.1:52900 on port 1883.
+1759032433: New client connected from 172.19.0.1:52900 as ESP8266Client (p2, c1, k15).
+1759032450: New connection from ::1:52682 on port 1883.
+1759032450: New client connected from ::1:52682 as auto-EA7DDF7C-BB41-B33F-114B-18275E50B6CC (p2, c1, k60).
+1759032450: Client auto-EA7DDF7C-BB41-B33F-114B-18275E50B6CC disconnected.
+1759032450: Client ESP8266Client closed its connection.
+1759032548: New connection from 172.19.0.1:45150 on port 1883.
+1759032548: New client connected from 172.19.0.1:45150 as ESP8266Client (p2, c1, k15).
+1759032571: Client ESP8266Client has exceeded timeout, disconnecting.
+1759032586: New connection from 172.19.0.1:33842 on port 1883.
+1759032586: New client connected from 172.19.0.1:33842 as ESP8266Client (p2, c1, k15).
+1759032593: New connection from 172.19.0.1:39456 on port 1883.
+1759032593: Client ESP8266Client already connected, closing old connection.
+1759032593: New client connected from 172.19.0.1:39456 as ESP8266Client (p2, c1, k15).
+1759032598: New connection from ::1:43114 on port 1883.
+1759032598: New client connected from ::1:43114 as auto-50036F28-E089-86CF-4AA7-EBF15EEE58D1 (p2, c1, k60).
+1759032598: Client auto-50036F28-E089-86CF-4AA7-EBF15EEE58D1 disconnected.
+1759032622: Client ESP8266Client has exceeded timeout, disconnecting.
+1759032641: New connection from 172.19.0.1:46958 on port 1883.
+1759032641: New client connected from 172.19.0.1:46958 as ESP8266Client (p2, c1, k15).
+1759032663: New connection from ::1:58004 on port 1883.
+1759032663: New client connected from ::1:58004 as auto-C7D66F11-BA92-F567-221B-1F2D7D300EC5 (p2, c1, k60).
+1759032663: Client auto-C7D66F11-BA92-F567-221B-1F2D7D300EC5 disconnected.
+1759032663: Client ESP8266Client closed its connection.
+1759032727: New connection from 172.19.0.1:54552 on port 1883.
+1759032727: New client connected from 172.19.0.1:54552 as ESP8266Client (p2, c1, k15).
+1759032737: New connection from 172.19.0.1:40100 on port 1883.
+1759032737: Client ESP8266Client already connected, closing old connection.
+1759032737: New client connected from 172.19.0.1:40100 as ESP8266Client (p2, c1, k15).
+1759033498: New connection from 172.19.0.1:35604 on port 1883.
+1759033498: Client ESP8266Client already connected, closing old connection.
+1759033498: New client connected from 172.19.0.1:35604 as ESP8266Client (p2, c1, k15).
+1759033625: Client ESP8266Client has exceeded timeout, disconnecting.
+1759033638: New connection from 172.19.0.1:35306 on port 1883.
+1759033638: New client connected from 172.19.0.1:35306 as ESP8266Client (p2, c1, k15).
+1759033696: New connection from 172.19.0.1:50600 on port 1883.
+1759033696: Client ESP8266Client already connected, closing old connection.
+1759033696: New client connected from 172.19.0.1:50600 as ESP8266Client (p2, c1, k15).
+1759033746: New connection from ::1:51336 on port 1883.
+1759033746: New client connected from ::1:51336 as auto-19693E69-816F-03D5-7AC1-503D5AE9ED96 (p2, c1, k60).
+1759033751: New connection from ::1:35394 on port 1883.
+1759033751: New client connected from ::1:35394 as auto-3DBB0DB1-A587-6F01-8D44-59CB703AC89A (p2, c1, k60).
+1759033751: Client auto-3DBB0DB1-A587-6F01-8D44-59CB703AC89A disconnected.
+1759033891: New connection from ::1:57350 on port 1883.
+1759033891: New client connected from ::1:57350 as auto-3EC4EB86-8E8E-107C-36F1-8286DD0BC7C0 (p2, c1, k60).
+1759033891: Client auto-3EC4EB86-8E8E-107C-36F1-8286DD0BC7C0 disconnected.
+1759033915: Client ESP8266Client has exceeded timeout, disconnecting.
+1759033955: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1759033972: New connection from 172.19.0.1:33182 on port 1883.
+1759033972: New client connected from 172.19.0.1:33182 as ESP8266Client (p2, c1, k15).
+1759034006: New connection from ::1:59356 on port 1883.
+1759034006: New client connected from ::1:59356 as auto-2B67EDF5-78CE-597F-8515-A8CBDCE30F87 (p2, c1, k60).
+1759034006: Client auto-2B67EDF5-78CE-597F-8515-A8CBDCE30F87 disconnected.
+1759034431: New connection from 172.19.0.1:51114 on port 1883.
+1759034431: New client connected from 172.19.0.1:51114 as auto-3EF1DE15-FE76-F04D-1FEB-110A91AF3ECC (p2, c1, k60).
+1759034431: Client auto-3EF1DE15-FE76-F04D-1FEB-110A91AF3ECC disconnected.
+1759034450: New connection from 172.19.0.1:39922 on port 1883.
+1759034450: Client ESP8266Client already connected, closing old connection.
+1759034450: New client connected from 172.19.0.1:39922 as ESP8266Client (p2, c1, k15).
+1759034464: New connection from ::1:40126 on port 1883.
+1759034464: New client connected from ::1:40126 as auto-9D95BB0D-1202-AC43-DF88-CB4529EF584E (p2, c1, k60).
+1759034464: Client auto-9D95BB0D-1202-AC43-DF88-CB4529EF584E disconnected.
+1759034492: New connection from 172.19.0.1:58074 on port 1883.
+1759034492: Client ESP8266Client already connected, closing old connection.
+1759034492: New client connected from 172.19.0.1:58074 as ESP8266Client (p2, c1, k15).
+1759034504: New connection from 172.19.0.1:36886 on port 1883.
+1759034504: Client ESP8266Client already connected, closing old connection.
+1759034504: New client connected from 172.19.0.1:36886 as ESP8266Client (p2, c1, k15).
+1759034527: Client ESP8266Client has exceeded timeout, disconnecting.
+1759034544: New connection from 172.19.0.1:43332 on port 1883.
+1759034544: New client connected from 172.19.0.1:43332 as ESP8266Client (p2, c1, k15).
+1759034555: New connection from 172.19.0.1:36488 on port 1883.
+1759034555: Client ESP8266Client already connected, closing old connection.
+1759034555: New client connected from 172.19.0.1:36488 as ESP8266Client (p2, c1, k15).
+1759034616: New connection from 172.19.0.1:44996 on port 1883.
+1759034616: Client ESP8266Client already connected, closing old connection.
+1759034616: New client connected from 172.19.0.1:44996 as ESP8266Client (p2, c1, k15).
+1759034724: Client ESP8266Client has exceeded timeout, disconnecting.
+1759034732: New connection from 172.19.0.1:46998 on port 1883.
+1759034732: New client connected from 172.19.0.1:46998 as ESP8266Client (p2, c1, k15).
+1759034744: New connection from 172.19.0.1:36832 on port 1883.
+1759034744: Client ESP8266Client already connected, closing old connection.
+1759034744: New client connected from 172.19.0.1:36832 as ESP8266Client (p2, c1, k15).
+1759034754: New connection from 172.19.0.1:36946 on port 1883.
+1759034754: New client connected from 172.19.0.1:36946 as auto-46B9491B-FC10-622B-685C-1CBE0483CBFF (p2, c1, k60).
+1759034754: Client auto-46B9491B-FC10-622B-685C-1CBE0483CBFF disconnected.
+1759034774: New connection from 172.19.0.1:60098 on port 1883.
+1759034774: New client connected from 172.19.0.1:60098 as auto-ED01737C-800C-B69A-6C88-7A447ED9FC2F (p2, c1, k60).
+1759034774: Client auto-ED01737C-800C-B69A-6C88-7A447ED9FC2F disconnected.
+1759034798: Client ESP8266Client has exceeded timeout, disconnecting.
+1759034821: New connection from 172.19.0.1:44448 on port 1883.
+1759034821: New client connected from 172.19.0.1:44448 as ESP8266Client (p2, c1, k15).
+1759034879: New connection from 172.19.0.1:34990 on port 1883.
+1759034879: New client connected from 172.19.0.1:34990 as auto-9DDA0AFD-569A-6179-5059-A31E65F1CC36 (p2, c1, k60).
+1759034885: New connection from 172.19.0.1:44224 on port 1883.
+1759034885: New client connected from 172.19.0.1:44224 as auto-089AA540-3B93-BAF6-D84E-27A9DEAD342D (p2, c1, k60).
+1759034885: Client auto-089AA540-3B93-BAF6-D84E-27A9DEAD342D disconnected.
+1759035097: New connection from 172.19.0.1:40494 on port 1883.
+1759035097: New client connected from 172.19.0.1:40494 as auto-48BCDF83-E655-3A47-D1A9-5725E1317FFD (p2, c1, k60).
+1759035097: Client auto-48BCDF83-E655-3A47-D1A9-5725E1317FFD disconnected.
+1759035102: Client auto-9DDA0AFD-569A-6179-5059-A31E65F1CC36 closed its connection.
+1759035106: New connection from 172.19.0.1:51344 on port 1883.
+1759035106: New client connected from 172.19.0.1:51344 as auto-C6781BA5-3815-3B77-6767-4C602733F91E (p2, c1, k60).
+1759035109: New connection from 172.19.0.1:51350 on port 1883.
+1759035109: New client connected from 172.19.0.1:51350 as auto-CB1238C6-B39C-6F6F-7701-A25B0850F3D9 (p2, c1, k60).
+1759035109: Client auto-CB1238C6-B39C-6F6F-7701-A25B0850F3D9 disconnected.
+1759035269: New connection from 172.19.0.1:36804 on port 1883.
+1759035269: New client connected from 172.19.0.1:36804 as auto-BDED574F-0A54-D248-5BE0-6C3E14784EF5 (p2, c1, k60).
+1759035269: Client auto-BDED574F-0A54-D248-5BE0-6C3E14784EF5 disconnected.
+1759035290: New connection from 172.19.0.1:60618 on port 1883.
+1759035290: New client connected from 172.19.0.1:60618 as auto-30F43463-3A97-449E-80A7-B837D03DD271 (p2, c1, k60).
+1759035290: Client auto-30F43463-3A97-449E-80A7-B837D03DD271 disconnected.
+1759035314: Client ESP8266Client has exceeded timeout, disconnecting.
+1759035338: New connection from 172.19.0.1:53964 on port 1883.
+1759035338: New client connected from 172.19.0.1:53964 as ESP8266Client (p2, c1, k15).
+1759035344: New connection from 172.19.0.1:48262 on port 1883.
+1759035344: New client connected from 172.19.0.1:48262 as auto-EE7A68D5-985D-0A4F-950B-0F08D85FD5D7 (p2, c1, k60).
+1759035344: Client auto-EE7A68D5-985D-0A4F-950B-0F08D85FD5D7 disconnected.
+1759035380: New connection from 172.19.0.1:60618 on port 1883.
+1759035380: Client ESP8266Client already connected, closing old connection.
+1759035380: New client connected from 172.19.0.1:60618 as ESP8266Client (p2, c1, k15).
+1759035402: Client auto-C6781BA5-3815-3B77-6767-4C602733F91E closed its connection.
+1759035432: New connection from 172.19.0.1:45762 on port 1883.
+1759035432: Client ESP8266Client already connected, closing old connection.
+1759035432: New client connected from 172.19.0.1:45762 as ESP8266Client (p2, c1, k15).
